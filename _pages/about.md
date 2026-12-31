@@ -38,4 +38,4 @@ Before that, I obtained my Bachelor's degree at [Wuhan University](https://www.w
   <br> Especially: Spatial Intelligence of VLMs, Human Pose and Motion, and Sports Understanding.
   <br> ~~Previously: 3D Perception in Autonomous Driving.~~
 
-(Updated on 2026-03-11)
+(Updated on 2026-12-31)
