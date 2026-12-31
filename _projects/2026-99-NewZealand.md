@@ -1,7 +1,7 @@
 ---
 layout: page
 title: project 1
-description: Senya, Norway
+description: Arrow Town, New Zealand
 img: assets/img/nz.jpg
 importance: 1
 category: 2026
